@@ -15,7 +15,7 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
-module mux2to1 (
+module mux2to1 ( 
     input  wire A,      // input line 0
     input  wire B,      // input line 1
     input  wire S,      // select line
@@ -150,6 +150,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 
 <img width="1908" height="1077" alt="Screenshot 2026-11-10 085135" src="https://github.com/user-attachments/assets/2ffc42a9-ae85-4f39-865f-7217e31770d7" />
+
+
 <img width="1892" height="1062" alt="Screenshot 2026-11-10 085204" src="https://github.com/user-attachments/assets/7268d316-1499-4c1b-a3b1-63e9dde1db4f" />
 
 
