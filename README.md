@@ -154,8 +154,6 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 <img width="1892" height="1062" alt="Screenshot 2026-11-10 085204" src="https://github.com/user-attachments/assets/3b935cd0-1059-4fb2-8dc0-b8e000619830" />
 
-
-
 ## Result
 
 Thus, the 2:1 Multiplexer and 1:2 Demultiplexer were designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
